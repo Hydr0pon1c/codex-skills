@@ -30,6 +30,7 @@ Prioritize first-impression quality (figures/tables/layout), logical flow, and e
 8. Use readable, minimal-ink tables.
 9. Keep formatting consistent and tidy.
 10. Avoid long, unbroken paragraphs or dense text blocks. When a section or subsection grows long, use concise `\paragraph{...}` headings to group related content where useful.
+11. Avoid gerunds in subheadings; prefer concise noun phrases.
 
 ## Terminology And Wording Consistency
 
