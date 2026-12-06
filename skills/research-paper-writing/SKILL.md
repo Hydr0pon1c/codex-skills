@@ -16,7 +16,9 @@ Prioritize first-impression quality (figures/tables/layout), logical flow, and e
 3. Rewrite paragraph-by-paragraph with one message per paragraph.
 4. Run reverse outlining after writing each section.
 5. Check every major claim in Abstract/Introduction against experimental evidence.
-6. Run final-paper adversarial review with `references/paper-review.md`.
+6. Organize main-text and appendix content according to the target venue's submission rules.
+7. Run final-paper adversarial review with `references/paper-review.md` and complete all textual revisions.
+8. Only after all textual content is finalized, adjust the main-text length and layout in a dedicated, paper-wide final pass.
 
 ## Global Principles
 
@@ -42,9 +44,17 @@ Prioritize first-impression quality (figures/tables/layout), logical flow, and e
 6. Avoid semicolons unless needed for clarity.
 7. Preserve original titles in citations and bibliography entries.
 
+## Appendix Placement And Final Layout
+
+1. Check the target venue's submission rules for the current track and submission stage, including whether the appendix may be submitted together with the main paper and how pages are counted.
+2. When the venue permits joint submission of the main paper and appendix, move detailed configuration descriptions from the main text to the appendix, including implementation settings, training and inference configurations, hyperparameters, hardware/software environments, and other reproducibility-oriented setup details. Keep only the essential setup information needed to understand the method, evaluate the results, or assess the fairness of comparisons in the main text, and add explicit cross-references to the appendix.
+3. If joint submission is not permitted, follow the venue's supplementary-material rules instead. Keep the main paper self-contained and do not remove information required to evaluate its claims.
+4. Complete all textual work across the main text and appendix, including section structure, prose, captions, terminology, cross-references, and claim-evidence alignment, before optimizing the page count or final layout. Do not shorten individual sections or repeatedly adjust formatting solely to meet the page limit while substantive writing is still in progress.
+5. Once the text is finalized, perform a single paper-wide layout phase: compile the full paper, check the venue-specific main-text page limit and counting rules, then coordinate text compression, figure/table placement and sizing, page breaks, and whitespace. Iterate within this final phase until the paper satisfies the official limits and remains readable, without violating the venue's formatting rules or sacrificing essential scientific content.
+
 ## Tables And Generated Figures
 
-1. Balance page text density by adjusting figure and table placement when useful, while keeping each close to the relevant discussion and preserving reading order.
+1. Keep figures and tables close to the relevant discussion and preserve reading order. Defer page-density balancing and final placement adjustments to the paper-wide layout phase after all textual revisions are complete.
 2. In main result tables, use `#FFC7CE` for best values and `#D9E7F4` for second-best values when highlighting is requested.
 3. For generated plots, match the established paper style: main titles, if present, use 25pt bold; subtitles, if present, use 22pt bold; axis labels use 20pt; tick labels use `tick_params` at 15pt; legends use 15pt; axes use `set_facecolor('#f5f5f5')`; borders/spines use linewidth 2; y-axis grids use `ax1.yaxis.grid(True, linestyle='--', linewidth=0.5, zorder=0)` when applicable; layouts use `plt.tight_layout(rect=[0,0,0.99,1])`.
 4. For bar charts, draw bar borders. For polar plots, keep `ax1.spines['polar'].set_visible(True)` and `ax1.spines['polar'].set_linewidth(2)`. For multi-axis figures, apply spine and tick styling consistently, e.g. `for spine in axs[0].spines.values(): spine.set_linewidth(2)` and `axs[0].tick_params(axis='both', labelsize=11)` when matching an existing figure family.
@@ -107,6 +117,7 @@ Use `references/paper-review.md` for the full checklist and workflow.
 5. If a claim cannot be supported by results, weaken or remove the claim.
 6. Before finalizing, append and answer a five-dimension self-review question list, then revise the paper based on unresolved items.
 7. Do not load all section references (Introduction/Abstract/Related Work/Method/Experiments/Conclusion) at once; load only the specific section guide needed for the current edit target.
+8. Apply `Appendix Placement And Final Layout` when revising the full paper: relocate detailed configuration descriptions when joint appendix submission is permitted, and defer page-limit optimization and final typesetting until all textual revisions are complete.
 
 ## Output Contract
 
