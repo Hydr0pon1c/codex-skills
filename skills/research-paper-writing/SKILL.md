@@ -24,25 +24,29 @@ Prioritize first-impression quality (figures/tables/layout), logical flow, and e
 
 1. Keep one paragraph for one message only.
 2. State the paragraph message in the first sentence.
-3. Make nouns self-contained; define new terms before reusing them.
-4. Maintain sentence-to-sentence flow (cause, contrast, consequence, or refinement).
-5. Iterate with adversarial self-review: read as a skeptical reviewer.
-6. Treat visual quality as core content, not decoration.
-7. Use a clean teaser and pipeline figure.
-8. Use readable, minimal-ink tables.
-9. Keep formatting consistent and tidy.
-10. Avoid long, unbroken paragraphs or dense text blocks. When a section or subsection grows long, use concise `\paragraph{...}` headings to group related content where useful.
-11. Avoid gerunds in subheadings; prefer concise noun phrases.
+3. Maintain sentence-to-sentence flow (cause, contrast, consequence, or refinement).
+4. Iterate with adversarial self-review: read as a skeptical reviewer.
+5. Treat visual quality as core content, not decoration.
+6. Use a clean teaser and pipeline figure.
+7. Use readable, minimal-ink tables.
+8. Keep formatting consistent and tidy.
+9. Avoid long, unbroken paragraphs or dense text blocks. When a section or subsection grows long, use concise `\paragraph{...}` headings to group related content where useful.
 
-## Terminology And Wording Consistency
+## Terminology, Wording, And Sentence Style
 
-1. Maintain a concise terminology map before editing. When a term changes, update abstract, main text, captions, tables, appendices, prompt listings, and generated figures consistently.
+Apply these rules to all newly drafted or revised paper prose, including the abstract, main text, captions, tables, appendices, prompt listings when editable, and generated figure text. These rules take precedence over wording suggestions in section-specific guides.
+
+1. Maintain a concise terminology map before editing. When a term changes, update the abstract, main text, captions, tables, appendices, prompt listings, and generated figures consistently.
 2. Use one stable term for each concept. Avoid alternating between near-synonyms unless they denote different technical objects.
-3. Avoid defensive phrasing by default. State evidence-aligned claims directly, and add limitations only when scientifically necessary.
-4. Define recurring technical phrases at first use with a short, concrete explanation.
-5. Spell out each abbreviation at first use as `full term (ABBR)`, separately in the abstract and main text if used in both.
-6. Avoid semicolons unless needed for clarity.
-7. Preserve original titles in citations and bibliography entries.
+3. Make nouns and references self-contained. Define new terms before reusing them, and explain recurring technical phrases at first use with a short, concrete definition.
+4. Spell out each abbreviation at first use as `full term (ABBR)`, separately in the abstract and main text if used in both.
+5. Avoid defensive phrasing by default. State evidence-aligned claims directly, and add limitations only when scientifically necessary. Avoid presenting the method as a series of incremental patches to a naive baseline.
+6. Avoid gerunds in subheadings. Prefer concise noun phrases.
+7. Do not use em dashes (—) or en dashes (–) as sentence punctuation. Use commas, parentheses, colons, or separate sentences instead. Standard hyphens in compound words and technical notation remain permitted.
+8. Minimize the use of semicolons. Use them only when necessary for clarity, and prefer separate sentences or simpler clause structures.
+9. Do not use the contrastive sentence patterns `X, not Y`, `not X but Y` (with or without a comma before `but`), or `X, rather than Y`. Prefer direct affirmative statements. Use `instead of` when an explicit contrast is necessary.
+10. Preserve original titles in citations and bibliography entries, along with verbatim quotations and required technical syntax.
+11. Before finalizing any draft or revision, check the text for terminology inconsistencies, prohibited punctuation and sentence patterns, and unnecessary semicolons. Rewrite any violations without changing the scientific meaning.
 
 ## Appendix Placement And Final Layout
 
@@ -112,12 +116,10 @@ Use `references/paper-review.md` for the full checklist and workflow.
 
 1. Build a mini-outline before drafting prose.
 2. For each subsection, explicitly include motivation, design, and technical advantage when applicable.
-3. Avoid writing style that looks like incremental patching of a naive baseline.
-4. Keep terminology stable across the full paper.
-5. If a claim cannot be supported by results, weaken or remove the claim.
-6. Before finalizing, append and answer a five-dimension self-review question list, then revise the paper based on unresolved items.
-7. Do not load all section references (Introduction/Abstract/Related Work/Method/Experiments/Conclusion) at once; load only the specific section guide needed for the current edit target.
-8. Apply `Appendix Placement And Final Layout` when revising the full paper: relocate detailed configuration descriptions when joint appendix submission is permitted, and defer page-limit optimization and final typesetting until all textual revisions are complete.
+3. If a claim cannot be supported by results, weaken or remove the claim.
+4. Before finalizing, append and answer a five-dimension self-review question list, then revise the paper based on unresolved items.
+5. Do not load all section references (Introduction/Abstract/Related Work/Method/Experiments/Conclusion) at once; load only the specific section guide needed for the current edit target.
+6. Apply `Appendix Placement And Final Layout` when revising the full paper: relocate detailed configuration descriptions when joint appendix submission is permitted, and defer page-limit optimization and final typesetting until all textual revisions are complete.
 
 ## Output Contract
 
