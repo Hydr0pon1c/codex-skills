@@ -31,6 +31,7 @@ Prioritize first-impression quality (figures/tables/layout), logical flow, and e
 7. Use readable, minimal-ink tables.
 8. Keep formatting consistent and tidy.
 9. Avoid long, unbroken paragraphs or dense text blocks. When a section or subsection grows long, use concise `\paragraph{...}` headings to group related content where useful.
+10. Avoid dense enumerations of exact numerical results in the Abstract and Introduction. Summarize the main findings, overall trends, and their significance in prose. Include only a small number of representative quantitative results when necessary to substantiate a central claim. Reserve detailed metric values, per-dataset breakdowns, and baseline-by-baseline comparisons for the Experiments section, tables, or appendix.
 
 ## Terminology, Wording, And Sentence Style
 
